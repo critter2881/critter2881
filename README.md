@@ -17,6 +17,10 @@ thoughtfully, and building for lasting impact.
 3. **Engineering** — turn ideas into usable, maintainable systems.
 4. **Continuity** — document decisions and improve with intention.
 
+## Rights and licensing
+
+Unless a repository or specific file is manually given a different written license, original materials owned by Positive Change Institute LLC are **All Rights Reserved**. Original profile content I own is likewise All Rights Reserved. Upstream forks and third-party materials remain subject to their own licenses; this policy does not revoke earlier grants. See the [account rights policy](RIGHTS_POLICY.md) and this profile repository's [LICENSE](LICENSE).
+
 ## Connect
 
 Learn more about [Positive Change Institute LLC](https://positive-change-institute-llc-sp1w.b12sites.com/).
